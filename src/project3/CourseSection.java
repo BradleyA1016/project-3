@@ -5,5 +5,9 @@ public abstract class CourseSection {
     public abstract boolean enrollStudent(Student student);
     public abstract boolean conflictsWith(CourseSection otherSection);
 }
-class Student { }
-class FacultyMember { }
+class Student {
+
+}
+class FacultyMember {
+
+}
